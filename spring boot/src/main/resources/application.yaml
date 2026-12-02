@@ -1,6 +1,7 @@
 spring:
   application:
     name: PO2
-    url: 'sqlLite//app.db'
-  flyway:
-    enable: false
+  database:
+    url: 'jdbc:sqlite:app.db'
+    flyway:
+      enabled: false
